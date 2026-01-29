@@ -1,5 +1,7 @@
 # 🚗 DM Drift GTA
 
+![DM Drift GTA](screenshots/main.png)
+
 **DM Drift GTA** is a drift server project for GTA, supported through the website [myrds.ru](http://myrds.ru).  
 Since its launch, the project has opened **5 servers**, with **2 servers currently online** and regularly monitored for player activity.
 
